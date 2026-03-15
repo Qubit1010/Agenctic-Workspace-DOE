@@ -1,0 +1,4 @@
+{
+  "webhooks": [],
+  "_comment": "Webhook slug to directive mapping. Each entry should have: slug, directive_path, and allowed_tools array"
+}

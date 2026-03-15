@@ -1,0 +1,35 @@
+# Core dependencies for DOE Agentic Workspace
+
+# AI/LLM APIs
+anthropic>=0.40.0
+openai>=1.54.0
+
+# Google Services
+google-auth>=2.35.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.149.0
+gspread>=6.1.2
+
+# Image Processing (for Instagram carousel generator)
+Pillow>=11.0.0
+requests>=2.32.0
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# Utilities
+pydantic>=2.10.0
+
+# Modal (for webhooks)
+modal>=0.68.0
+
+# Slack notifications
+slack-sdk>=3.33.0
+
+# RSS Feed Processing (deprecated - Upwork RSS discontinued)
+feedparser>=6.0.10
+beautifulsoup4>=4.12.3
+
+# Web Scraping
+playwright>=1.41.0

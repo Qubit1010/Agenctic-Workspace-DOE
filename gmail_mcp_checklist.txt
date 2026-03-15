@@ -1,0 +1,112 @@
+╔══════════════════════════════════════════════════════════════╗
+║           GMAIL MCP SETUP CHECKLIST                          ║
+║           For: hassanaleem86@gmail.com                       ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 STEP 1: GOOGLE CLOUD SETUP
+────────────────────────────────────────────────────────────────
+□ Open: https://console.cloud.google.com/projectcreate
+□ Sign in with hassanaleem86@gmail.com
+□ Create new project named "Claude Gmail MCP"
+□ Wait for project creation to complete
+
+📋 STEP 2: ENABLE GMAIL API
+────────────────────────────────────────────────────────────────
+□ Open: https://console.cloud.google.com/apis/library/gmail.googleapis.com
+□ Make sure "Claude Gmail MCP" project is selected (top left)
+□ Click "Enable" button
+□ Wait for API to be enabled
+
+📋 STEP 3: CREATE OAUTH CREDENTIALS
+────────────────────────────────────────────────────────────────
+□ Open: https://console.cloud.google.com/apis/credentials
+□ Click "Create Credentials" → "OAuth client ID"
+
+   IF PROMPTED TO CONFIGURE CONSENT SCREEN:
+   ┌────────────────────────────────────────────────────────────┐
+   │ □ Click "Configure Consent Screen"                         │
+   │ □ Choose "External" user type                              │
+   │ □ Fill in OAuth consent screen:                            │
+   │   • App name: Claude Gmail MCP                             │
+   │   • User support email: hassanaleem86@gmail.com            │
+   │   • Developer contact: hassanaleem86@gmail.com             │
+   │ □ Click "Save and Continue"                                │
+   │ □ Skip scopes (click "Save and Continue")                  │
+   │ □ Add test user: hassanaleem86@gmail.com                   │
+   │ □ Click "Save and Continue"                                │
+   └────────────────────────────────────────────────────────────┘
+
+   BACK TO CREATE OAUTH CLIENT:
+   □ Application type: Desktop app
+   □ Name: Claude Gmail MCP Client
+   □ Click "Create"
+
+📋 STEP 4: DOWNLOAD CREDENTIALS
+────────────────────────────────────────────────────────────────
+□ Click download icon (⬇️) next to your OAuth client
+□ File downloads as: client_secret_XXXXX.json
+□ Rename to: gcp-oauth.keys.json
+□ Move to: C:\Users\Aleem\.gmail-mcp\gcp-oauth.keys.json
+
+📋 STEP 5: RUN SETUP SCRIPT
+────────────────────────────────────────────────────────────────
+□ Double-click: setup_gmail_mcp.bat
+   OR run in terminal:
+   cd "C:\Users\Aleem\OneDrive\Documents\Agenctic Workspace DOE"
+   setup_gmail_mcp.bat
+
+□ Script will:
+   ✓ Verify credentials file exists
+   ✓ Run OAuth authentication (opens browser)
+   ✓ Add Gmail MCP to Claude Code
+   ✓ Verify setup
+
+📋 STEP 6: AUTHENTICATE WITH GOOGLE
+────────────────────────────────────────────────────────────────
+□ Browser opens automatically
+□ Sign in with hassanaleem86@gmail.com
+□ Click "Continue" on consent screen
+□ Grant all requested Gmail permissions:
+   • Read, compose, send, and permanently delete email
+   • Manage drafts and settings
+   • Manage labels
+□ Wait for "Authentication successful" message
+
+📋 STEP 7: VERIFY SETUP
+────────────────────────────────────────────────────────────────
+□ Run: claude mcp list
+□ Verify "gmail" appears in the list
+□ Status should show as "connected" or "authenticated"
+
+📋 STEP 8: TEST EMAIL SENDING
+────────────────────────────────────────────────────────────────
+□ In Claude Code, say:
+   "Send a test email to hassanaleem86@gmail.com with subject 'MCP Setup Test'"
+□ Check your inbox for the test email
+□ ✓ Setup complete!
+
+════════════════════════════════════════════════════════════════
+
+📁 FILES CREATED:
+• C:\Users\Aleem\.gmail-mcp\gcp-oauth.keys.json (you create this)
+• C:\Users\Aleem\.gmail-mcp\credentials.json (auto-created)
+
+📝 DOCUMENTATION:
+• GMAIL_MCP_SETUP.md - Detailed setup guide
+• setup_gmail_mcp.bat - Automated setup script
+• gmail_mcp_checklist.txt - This checklist
+
+💡 QUICK REFERENCE:
+• Google Cloud Console: https://console.cloud.google.com
+• Your project: Claude Gmail MCP
+• Your email: hassanaleem86@gmail.com
+• Credentials location: C:\Users\Aleem\.gmail-mcp\
+
+════════════════════════════════════════════════════════════════
+
+⚠️  CURRENT STATUS: WAITING FOR YOU TO COMPLETE GOOGLE CLOUD SETUP
+
+Next step: Complete the Google Cloud OAuth setup in your browser tabs,
+then download and place gcp-oauth.keys.json in the correct location.
+
+When ready, run: setup_gmail_mcp.bat

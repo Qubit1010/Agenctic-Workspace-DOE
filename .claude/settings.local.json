@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npm install:*)",
+      "Bash(node --version:*)",
+      "Bash(npm --version:*)",
+      "Bash(claude mcp list:*)",
+      "Bash(start https://console.cloud.google.com/projectcreate)",
+      "Bash(start https://console.cloud.google.com/apis/library/gmail.googleapis.com)",
+      "Bash(start https://console.cloud.google.com/apis/credentials)",
+      "Bash(start NEXT_STEPS.md)",
+      "Bash(start https://console.cloud.google.com/apis/credentials/consent)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(start fix_oauth_and_authenticate.bat)",
+      "Bash(claude mcp remove:*)",
+      "Bash(claude mcp add:*)",
+      "Bash(python execution/generate_instagram_carousel.py:*)",
+      "Bash(pip install:*)",
+      "Bash(python execution/generate_nexuspoint_strategy.py:*)",
+      "Bash(dir:*)",
+      "Bash(ls:*)",
+      "Bash(start .tmpwebsite_strategy_nexuspoint_20260105_115557.docx)",
+      "Bash(cmd /c \"start .tmp\\\\website_strategy_nexuspoint_20260105_115557.docx\")",
+      "Bash(python:*)",
+      "Bash(cmd /c \"start .tmp\\\\discovery_planning_nexuspoint_20260105_123841.docx\")",
+      "Bash(cmd /c \"start .tmp\\\\website_content_nexuspoint_20260105_133606.docx\")",
+      "Bash(playwright install:*)",
+      "Bash(if not exist .tmp mkdir .tmp)"
+    ]
+  }
+}
